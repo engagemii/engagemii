@@ -17,7 +17,7 @@ Engagemii tracks more than 82 million companies and how visible each one is to A
 engines. Checking and fixing your own company is free: the score, your AI visibility page,
 the fix kit and AI crawler monitoring. Plans are shown inside the account.
 
-The data: 115 columns per company (every one in every record, in 13 groups). Records cost
+The data: 116 columns per company (every one in every record, in 13 groups). Records cost
 10 cents each, 5 cents from 5,000; the add-ons cost 1 cent a record each, 0.5 cents from
 5,000. Get them as files (CSV, JSON or Excel), through the records API or MCP server, or on
 Databricks Marketplace. We never sell emails, people's names or personal phone numbers.
