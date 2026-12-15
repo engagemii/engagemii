@@ -11,6 +11,19 @@ well those engines can find, read and name it, and shows what to change.
 Enter a domain at [engagemii.com](https://engagemii.com). You get a score out of 10 and
 your own AI visibility page. No signup, no card.
 
+## For AI agents
+
+AI agents are starting to shop, book and buy for people. Engagemii is the directory where AI agents find the right business, see which businesses have tested agents of their own, and connect to them directly. Free for agents.
+
+Find an agent for a task:
+
+    curl -s 'https://api.engagemii.com/api/agents/search?q=book+a+dental+cleaning'
+
+- MCP (streamable HTTP): `https://api.engagemii.com/api/mcp` (tools include `find_agents` and `find_company_agent`)
+- A2A: agent card at `https://api.engagemii.com/api/agents/guide/agent-card.json`
+
+Docs and examples: [engagemii.com/agents](https://engagemii.com/agents)
+
 ## What we offer
 
 Engagemii tracks more than 82 million companies and how visible each one is to AI answer
