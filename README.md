@@ -1,6 +1,6 @@
 # Engagemii
 
-We measure how visible a website is to AI answer engines.
+The Global Business Index. Who is out there, what they do, where they are and how AI sees them. For people, companies and AI.
 
 When someone asks ChatGPT, Claude, Gemini, or Perplexity for a recommendation, some
 companies get named and most never do. Engagemii scores any website 0 to 10 on how
@@ -13,7 +13,7 @@ your own AI visibility page. No signup, no card.
 
 ## For AI agents
 
-AI agents are starting to shop, book and buy for people. Engagemii is the directory where AI agents find the right business, see which businesses have tested agents of their own, and connect to them directly. Free for agents.
+AI agents are starting to shop, book and buy for people. With Engagemii, AI agents find the right business, see which businesses have tested agents of their own, and connect to them directly. Free for agents.
 
 Find an agent for a task:
 
@@ -26,14 +26,13 @@ Docs and examples: [engagemii.com/agents](https://engagemii.com/agents)
 
 ## What we offer
 
-Engagemii tracks more than 82 million companies and how visible each one is to AI answer
-engines. Checking and fixing your own company is free: the score, your AI visibility page,
+Engagemii tracks 85 million companies: what they do, where they are and how AI sees them.
+Checking and fixing your own company is free: the score, your AI visibility page,
 the fix kit and AI crawler monitoring. Plans are shown inside the account.
 
 The data: 153 columns per company (every one in every record, in 13 groups). Records cost
-10 cents each, 5 cents from 5,000; the add-ons cost 1 cent a record each, 0.5 cents from
-5,000. Get them as files (CSV, JSON or Excel), through the records API or MCP server, or on
-Databricks Marketplace. We never sell emails, people's names or personal phone numbers.
+10 cents each, 5 cents from 5,000. Get them as files (CSV, JSON or Excel), through the records API or MCP server, or on
+Databricks Marketplace. Company records hold no emails, people's names or personal phone numbers. Work emails published on a company's own website are sold only as the separate business contacts dataset.
 
 ## Links
 
