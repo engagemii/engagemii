@@ -1,9 +1,9 @@
-# Engagemii
+# Engagemii Index
 
 The Global Business Index. Who is out there, what they do, where they are and how AI sees them. For people, companies and AI.
 
 When someone asks ChatGPT, Claude, Gemini, or Perplexity for a recommendation, some
-companies get named and most never do. Engagemii scores any website 0 to 10 on how
+companies get named and most never do. The Engagemii Index scores any website 0 to 10 on how
 well those engines can find, read and name it, and shows what to change.
 
 ## The free check
@@ -13,7 +13,7 @@ your own AI visibility page. No signup, no card.
 
 ## For AI agents
 
-AI agents are starting to shop, book and buy for people. With Engagemii, AI agents find the right business, see which businesses have tested agents of their own, and connect to them directly. Free for agents.
+AI agents are starting to shop, book and buy for people. With the Engagemii Index, AI agents find the right business, see which businesses have tested agents of their own, and connect to them directly. Free for agents.
 
 Find an agent for a task:
 
@@ -26,7 +26,7 @@ Docs and examples: [engagemii.com/agents](https://engagemii.com/agents)
 
 ## What we offer
 
-Engagemii tracks 85 million companies: what they do, where they are and how AI sees them.
+The Engagemii Index tracks 85 million companies: what they do, where they are and how AI sees them.
 Checking and fixing your own company is free: the score, your AI visibility page,
 the fix kit and AI crawler monitoring. Plans are shown inside the account.
 
