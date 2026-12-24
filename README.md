@@ -30,7 +30,7 @@ Engagemii tracks 85 million companies: what they do, where they are and how AI s
 Checking and fixing your own company is free: the score, your AI visibility page,
 the fix kit and AI crawler monitoring. Plans are shown inside the account.
 
-The data: 153 columns per company (every one in every record, in 13 groups). Records cost
+The data: 155 columns per company (every one in every record, in 13 groups). Records cost
 10 cents each, 5 cents from 5,000. Get them as files (CSV, JSON or Excel), through the records API or MCP server, or on
 Databricks Marketplace. Company records hold no emails, people's names or personal phone numbers. Work emails published on a company's own website are sold only as the separate business contacts dataset.
 
